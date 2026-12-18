@@ -1,27 +1,27 @@
 {
   "reddit": {
-    "count": 0,
+    "count": 1500,
     "subreddits": [
       "AskHistorians",
       "ChangeMyView",
       "tifu",
       "science",
       "personalfinance"
-    ]
+    ],
+    "note": "~65K total across 5 subreddits"
   },
   "wikipedia": {
-    "count": 800,
+    "count": 50,
     "sources": [
       "recent_edits",
-      "wikitext"
+      "wikitext_articles"
     ]
   },
   "forums": {
-    "count": 210,
-    "sources": [
-      "hackernews",
-      "stackoverflow",
-      "lesswrong"
-    ]
+    "count": 150,
+    "breakdown": {
+      "hackernews": 100,
+      "stackoverflow": 50
+    }
   }
 }
