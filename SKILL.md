@@ -32,6 +32,7 @@ These instructions take precedence over every pattern below.
 - Preserve requests, deadlines, exceptions and anything the reader needs to act.
 - Leave the writer's conclusion intact, including its strength. Copy any disputed conclusion verbatim in a style edit, just as you would a direct quote. Save objections for a review or fact-check.
 - Use writing samples for style only. Treat everything that happened in the sample as a separate story.
+- When editing toward an AI scorer, guard against meaning loss: prefer changing one passage with clear evidence over multiple passages where signals are weak. If two unrelated problems appear together, intervene; if only one is present and the rest of the passage reads well, leave it.
 
 ### Voice
 
@@ -403,6 +404,8 @@ Use the surrounding conversation when available. If the audience is unclear, lea
 
 Customer acquisition emails have their own set of AI-tells that differ from general prose. The patterns below address problems that are common in this domain but less visible in broader text.
 
+**Readers over scorers.** Pattern matches are signals, not orders to change. When the scorer flags something but readers prefer it unchanged, trust them. The scorer's signals (dashes, stock words) are surface tells — they correlate with AI writing but don't guarantee poor readability.
+
 ### 27. Artificial urgency
 
 Watch for stock urgency phrases that don't correspond to a real deadline or constraint: "Don't miss out", "Limited time offer", "Act now" when there's nothing actually limited, and "Hurry while supplies last" on evergreen products. A human sets urgency by context — "I'm launching Thursday — want in?" — not by formula.
@@ -508,6 +511,14 @@ Watch for: (a) jargon replacing clear words — *leverages* → *uses*, *organiz
 
 **After**
 > We help companies simplify their reporting workflow. It cuts the time teams spend on it by 40%. — [Name]
+
+### When to hold back
+
+Apply these rules before intervening:
+
+- **Weak alone.** If a single domain tell appears in isolation, look for other problems in the passage first. One of these choices can be deliberate — "limited time" might be genuine; one CTA is fine; a warm opening with no other tells doesn't need fixing.
+- **Meaning over signal.** When a pattern would change meaning or lose specificity, leave the text alone even if it matches the tell. This is the same judgment as §1 (Not X but Y): keep a real contrast where both halves tell the reader something.
+- **No change is fine.** If the passage already reads well and only one weak domain signal appears, return the original unchanged. Don't write another moral to fill its place.
 
 ## H. Domain mode guide (with decision logic)
 
