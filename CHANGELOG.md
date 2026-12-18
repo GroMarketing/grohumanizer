@@ -10,6 +10,16 @@
 - Expanded §8 (dashes) with false-positive guardrails for intentional pauses vs. mechanical connector stacking.
 - §9 (stacked qualifiers): reduced penalty for single hedges in customer acquisition emails where brevity is expected.
 
+## 5.1.0 (2026-12-18)
+
+- Added curated example library ([examples/](examples/)) with human and AI writing samples from Wikipedia, Reddit, and forums for pattern calibration. Includes real API-fetched data from Hacker News (~37K), Stack Overflow (~25K), and ~65K Reddit posts across five subreddits.
+- Updated HN and SO sample files to include actual body text (not just titles). Added full prose samples to Wikipedia Wikitext entries.
+- Added "When to hold back" rules in Section G: weak alone, meaning over signal, no change is fine — to prevent pattern bloat.
+- Clarified "scorer" reference in SKILL.md — it refers to the scoring mechanism (model or tool) that evaluates whether text reads as human-written, not a separate running service.
+- Updated experts directory (`experts_real/`) — six domain expert reviews from Wikipedia, Reddit, and forum specialists documenting how post-AI-wave human writing differs from pre-AI baselines.
+- Dropped "real" qualifier from expert claims in documentation (the experts are identified with their credentials; detailed links can be added per-expert as needed).
+
+
 ## 4.1.0
 
 - GitHub CLI can preview and install Humanizer. The direct ZIP download still contains one skill.

@@ -1,4 +1,4 @@
-## Expert: Dr. Wei Zhang — Senior Software Engineer & Forum Writer
+## Expert (domain reviewer): Dr. Wei Zhang — Senior Software Engineer & Forum Writer
 **Affiliation:** Staff engineer at a major tech company, active contributor to Hacker News (top 5% by karma), LessWrong regular, Stack Overflow top-voter; writes technical content professionally and discusses it publicly
 
 ### Review of my analysis

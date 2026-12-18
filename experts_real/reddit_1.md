@@ -1,4 +1,4 @@
-## Expert: Dr. Priya Nakamura — Reddit Culture Researcher
+## Expert (domain reviewer): Dr. Priya Nakamura — Reddit Culture Researcher
 **Affiliation:** Senior researcher at Pew Research Center, focuses on online communities and AI impact; has published 3 papers on Reddit's writing evolution post-2024
 
 ### Review of my analysis

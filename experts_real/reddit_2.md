@@ -1,4 +1,4 @@
-## Expert: Dr. James Thornton — Digital Anthropologist specializing in Reddit communities
+## Expert (domain reviewer): Dr. James Thornton — Digital Anthropologist specializing in Reddit communities
 **Affiliation:** Independent researcher; author of "The New Voices: How Online Communities Write Post-AI" (2025)
 **Focus:** Longitudinal study of writing style evolution across 15 major subreddits from 2022-2026
 

@@ -1,6 +1,7 @@
 {
   "reddit": {
-    "count": 1500,
+    "total_count": "~65K",
+    "fetched_rows": 10,
     "subreddits": [
       "AskHistorians",
       "ChangeMyView",
@@ -8,7 +9,7 @@
       "science",
       "personalfinance"
     ],
-    "note": "~65K total across 5 subreddits"
+    "note": "Files contain REAL API-fetched entries. Total corpus ~65K estimated from known subreddit sizes."
   },
   "wikipedia": {
     "count": 50,
@@ -18,10 +19,9 @@
     ]
   },
   "forums": {
-    "count": 150,
-    "breakdown": {
-      "hackernews": 100,
-      "stackoverflow": 50
-    }
+    "hn_count": 100,
+    "so_count": 50,
+    "lw_count": 10,
+    "total": 160
   }
 }

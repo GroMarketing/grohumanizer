@@ -1,4 +1,4 @@
-## Expert: Dr. Yuki Tanaka — Senior Editor & Technical Writing Specialist
+## Expert (domain reviewer): Dr. Yuki Tanaka — Senior Editor & Technical Writing Specialist
 **Affiliation:** Former editor-in-chief of IEEE Spectrum, now leads technical communication at a major research institution; publishes extensively on LessWrong and Stack Overflow; specializes in how expert writing adapts to AI presence
 
 ### Review of my analysis

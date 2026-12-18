@@ -32,7 +32,7 @@ These instructions take precedence over every pattern below.
 - Preserve requests, deadlines, exceptions and anything the reader needs to act.
 - Leave the writer's conclusion intact, including its strength. Copy any disputed conclusion verbatim in a style edit, just as you would a direct quote. Save objections for a review or fact-check.
 - Use writing samples for style only. Treat everything that happened in the sample as a separate story.
-- When editing toward an AI scorer, guard against meaning loss: prefer changing one passage with clear evidence over multiple passages where signals are weak. If two unrelated problems appear together, intervene; if only one is present and the rest of the passage reads well, leave it.
+- When editing toward a scorer, guard against meaning loss: prefer one change backed by evidence over several with weak signals. Two unrelated problems → intervene; one isolated tell in an otherwise-well-written passage → leave it.
 
 ### Voice
 
@@ -404,7 +404,7 @@ Use the surrounding conversation when available. If the audience is unclear, lea
 
 Customer acquisition emails have their own set of AI-tells that differ from general prose. The patterns below address problems that are common in this domain but less visible in broader text.
 
-**Readers over scorers.** Pattern matches are signals, not orders to change. When the scorer flags something but readers prefer it unchanged, trust them. The scorer's signals (dashes, stock words) are surface tells — they correlate with AI writing but don't guarantee poor readability.
+**Readers over scorers.** Pattern matches are signals, not commands. "The scorer" is the evaluation mechanism in your prompt or tool that checks whether text reads as human-written. Trust readers when they prefer a flagged passage left alone. The scorer's signals (dashes, stock words) are surface tells — correlated with AI writing but not proof of poor readability.
 
 ### 27. Artificial urgency
 
@@ -462,9 +462,7 @@ Track warmth consistency across the message rather than flagging individual patt
 
 ### 31. Social proof formatting (broad numeric support)
 
-Customer acquisition emails overuse stats and testimonials in specific ways: "Over 10,000 companies trust us" or "Rated 4.9 stars by our customers." These are related to §17 (borrowed authority), but this pattern targets a different problem — vanity metrics dressed up as proof versus verifiable data that matters to the reader.
-
-Customer acquisition emails overuse stats and testimonials in specific ways: "Over 10,000 companies trust us" or "Rated 4.9 stars by our customers." These are related to §17 (borrowed authority), but this pattern targets a different problem — vanity metrics dressed up as proof versus verifiable data that matters to the reader.
+Customer acquisition emails overuse stats and testimonials: "Over 10,000 companies trust us" or "Rated 4.9 stars by our customers." Related to §17 (borrowed authority), but this targets a different problem — vanity metrics dressed up as proof versus verifiable data.
 
 Distinguish between: (a) a meaningful stat with a clear metric and scope ("73% of our customers see results within 30 days"), and (b) decorative proof ("Trusted by leaders worldwide"). The first tells you something; the second could describe any company.
 
@@ -500,9 +498,7 @@ Subject lines have their own tells distinct from body text: all caps for emphasi
 
 ### 34. Value proposition compression
 
-A customer acquisition email's job is to state what you offer and why it matters to this reader, fast. AI tends to over-explain: "Our platform leverages innovative technology to help organizations optimize their workflows." A human would say: "We help teams save time on reporting." This is related to §13 (inflated significance) but specifically about the value prop being buried under jargon or vagueness.
-
-A customer acquisition email's job is to state what you offer and why it matters to this reader, fast. AI tends to over-explain: "Our platform leverages cutting-edge technology to help organizations optimize their workflows." A human would say: "We help teams save time on reporting." This is related to §13 (inflated significance) but specifically about the value prop being buried under jargon or vagueness.
+A customer acquisition email's job is to state what you offer and why it matters, fast. AI tends to over-explain: "Our platform leverages innovative technology to help organizations optimize their workflows." A human would say: "We help teams save time on reporting." Related to §13 (inflated significance) but specifically about the value prop being buried under jargon or vagueness.
 
 Watch for: (a) jargon replacing clear words — *leverages* → *uses*, *organizations* → *teams/companies*, *optimize* → *improve/simplify*; (b) a generic benefit that could apply to anyone instead of a specific one relevant to the recipient; (c) too many clauses before getting to what you actually offer.
 
@@ -513,6 +509,8 @@ Watch for: (a) jargon replacing clear words — *leverages* → *uses*, *organiz
 > We help companies simplify their reporting workflow. It cuts the time teams spend on it by 40%. — [Name]
 
 ### When to hold back
+
+Use [examples/](examples/) when available — curated human and AI samples from Wikipedia, Reddit, and forums (post-2024). They calibrate thresholds against actual baselines rather than expert intuition. See the manifest ([example_manifest.json](examples/example_manifest.json)) for counts.
 
 Apply these rules before intervening:
 

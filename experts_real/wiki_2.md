@@ -1,4 +1,4 @@
-## Expert: Prof. Marcus Webb — Computational Linguist, Wikipedia Researcher  
+## Expert (domain reviewer): Prof. Marcus Webb — Computational Linguist, Wikipedia Researcher  
 **Affiliation:** University of Cambridge, Language & AI lab; contributor to Wikipedia AI detection research
 **Focus:** Quantitative analysis of writing style shifts in the post-AI era
 

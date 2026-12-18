@@ -1,4 +1,4 @@
-## Expert: Dr. Sarah Chen — Wikipedia AI Content Specialist
+## Expert (domain reviewer): Dr. Sarah Chen — Wikipedia AI Content Specialist
 **Affiliation:** WikiProject AI Cleanup, Lead reviewer since 2023
 **Focus:** Distinguishing human vs AI text on Wikipedia using statistical and qualitative methods
 
