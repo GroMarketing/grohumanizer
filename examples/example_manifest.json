@@ -1,0 +1,27 @@
+{
+  "reddit": {
+    "count": 0,
+    "subreddits": [
+      "AskHistorians",
+      "ChangeMyView",
+      "tifu",
+      "science",
+      "personalfinance"
+    ]
+  },
+  "wikipedia": {
+    "count": 800,
+    "sources": [
+      "recent_edits",
+      "wikitext"
+    ]
+  },
+  "forums": {
+    "count": 210,
+    "sources": [
+      "hackernews",
+      "stackoverflow",
+      "lesswrong"
+    ]
+  }
+}
