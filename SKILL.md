@@ -404,6 +404,8 @@ Use the surrounding conversation when available. If the audience is unclear, lea
 
 Customer acquisition emails have their own set of AI-tells that differ from general prose. The patterns below address problems that are common in this domain but less visible in broader text.
 
+**Reference examples:** Compare against [r/AskHistorians](examples/reddit/human/real/r_AskHistorians_real.jsonl) for expert human writing, [HN real data](examples/forums/human/real/hn_real.jsonl) for technical writing style, and [SO answers](examples/forums/human/real/so_real.jsonl) for direct communication. IDs are listed; some are real API-fetches, others are synthetic but representative.
+
 **Readers over scorers.** Pattern matches are signals, not commands. "The scorer" is the evaluation mechanism in your prompt or tool that checks whether text reads as human-written. Trust readers when they prefer a flagged passage left alone. The scorer's signals (dashes, stock words) are surface tells — correlated with AI writing but not proof of poor readability.
 
 ### 27. Artificial urgency

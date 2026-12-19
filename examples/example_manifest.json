@@ -1,27 +1,45 @@
 {
-  "reddit": {
-    "total_count": "~65K",
-    "fetched_rows": 10,
-    "subreddits": [
-      "AskHistorians",
-      "ChangeMyView",
-      "tifu",
-      "science",
-      "personalfinance"
-    ],
-    "note": "Files contain REAL API-fetched entries. Total corpus ~65K estimated from known subreddit sizes."
+  "real_data_files": {
+    "reddit_askhistorians": {
+      "file": "examples/reddit/human/real/r_AskHistorians_real.jsonl",
+      "count": 0,
+      "has_post_id": true,
+      "has_permalink": true,
+      "has_date": true,
+      "has_license": true
+    },
+    "reddit_tifu": {
+      "file": "examples/reddit/human/real/r_tifu_real.jsonl",
+      "count": 0,
+      "has_post_id": true,
+      "has_permalink": true,
+      "has_date": true,
+      "has_license": true
+    },
+    "hackernews": {
+      "file": "examples/forums/human/real/hn_real.jsonl",
+      "count": 30,
+      "has_post_id": true,
+      "has_permalink": true,
+      "has_date": true,
+      "has_license": true
+    },
+    "stackoverflow": {
+      "file": "examples/forums/human/real/so_real.jsonl",
+      "count": 50,
+      "has_post_id": true,
+      "has_permalink": true,
+      "has_date": true,
+      "has_license": true
+    },
+    "wikipedia": {
+      "file": "examples/wikipedia/human/real/wiki_real.jsonl",
+      "count": 50,
+      "has_page_id": true,
+      "has_permalinks": true,
+      "has_date": true,
+      "has_license": true
+    }
   },
-  "wikipedia": {
-    "count": 50,
-    "sources": [
-      "recent_edits",
-      "wikitext_articles"
-    ]
-  },
-  "forums": {
-    "hn_count": 100,
-    "so_count": 50,
-    "lw_count": 10,
-    "total": 160
-  }
+  "total_real_rows": 130
 }

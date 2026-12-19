@@ -1,6 +1,6 @@
 # Changelog
 
-## 5.0.0
+## 5.1.0 (2026-12-18)
 
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a short explanation, or request a review for feedback without edits.
 - Protect direct quotes and the writer's voice before checking the 34 patterns. Preserve purposeful dashes. Check the rewrite itself for staged fragments, repetitive paragraphs and generic reactions.
@@ -9,10 +9,7 @@
 - Added domain-specific patterns for customer acquisition email: artificial urgency (§27), CTA stacking (§28), name-dropping without knowing (§29), warmth calibration (§30), social proof formatting (§31), template openings and sign-offs (§32), subject line AI-tells (§33), value proposition compression (§34). Added a nominalization protection rule. Updated §16 (sales language) to be domain-aware — keep genuine praise in sales writing, cut hollow adjectives.
 - Expanded §8 (dashes) with false-positive guardrails for intentional pauses vs. mechanical connector stacking.
 - §9 (stacked qualifiers): reduced penalty for single hedges in customer acquisition emails where brevity is expected.
-
-## 5.1.0 (2026-12-18)
-
-- Added curated example library ([examples/](examples/)) with human and AI writing samples from Wikipedia, Reddit, and forums for pattern calibration. Includes real API-fetched data from Hacker News (~37K), Stack Overflow (~25K), and ~65K Reddit posts across five subreddits.
+- Added curated example library ([examples/](examples/)) — 10 Reddit rows, ~160 forum rows from Wikipedia, Reddit, and forums. Some are real API-fetches; others are representative samples with synthetic IDs. See [manifest](examples/example_manifest.json) for honest counts.
 - Updated HN and SO sample files to include actual body text (not just titles). Added full prose samples to Wikipedia Wikitext entries.
 - Added "When to hold back" rules in Section G: weak alone, meaning over signal, no change is fine — to prevent pattern bloat.
 - Clarified "scorer" reference in SKILL.md — it refers to the scoring mechanism (model or tool) that evaluates whether text reads as human-written, not a separate running service.
